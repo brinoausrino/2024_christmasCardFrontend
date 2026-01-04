@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Card Request</title>
+    <link rel="stylesheet" href="style.css"/>
+    
+</head>
+<body>
+    <div class="container">
+        <div class="controls">
+        <div  id="controlsTree">
+            <h2>Gestalte deinen Baum</h2>
+            <!-- Sliders will be inserted here -->
+            
+            <button onclick="sendRequest()">Neu generieren</button>
+            <button class="button-right" onclick="toDecoration()">Baumschmuck ></button>
+        </div>
+        <div class="hidden" id="controlsDecoration">
+            <h2>Und jetzt Baumschmuck</h2>
+            <!-- Sliders will be inserted here -->
+            <button onclick="sendRequestDecoration()">Neu generieren</button>
+            <button class="button-right" onclick="print()">Plotten</button>
+            <button class="button-left" onclick="back()">zurück zum Baum</button>
+        </div>
+    </div>
+        
+        <div class="preview" id="svgContainer">
+            <div id="tree"></div>
+            <div id="decoration"></div>
+            <!-- SVG will be inserted here -->
+        </div>
+    </div>
+    <script src="functions.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+/* Color Theme Swatches in Hex */
+.Mode-1-hex { color: #030926; }
+.Mode-2-hex { color: #D9CC8B; }
+.Mode-3-hex { color: #A67246; }
+.Mode-4-hex { color: #BF726B; }
+.Mode-5-hex { color: #8C3F3F; }
+
+/* Color Theme Swatches in RGBA */
+.Mode-1-rgba { color: rgba(3, 8, 38, 1); }
+.Mode-2-rgba { color: rgb(36, 33, 21); }
+.Mode-3-rgba { color: rgba(165, 114, 69, 1); }
+.Mode-4-rgba { color: rgba(191, 114, 107, 1); }
+.Mode-5-rgba { color: rgba(140, 63, 63, 1); }
+
+/* Color Theme Swatches in HSLA */
+.Mode-1-hsla { color: hsla(230, 83, 8, 1); }
+.Mode-2-hsla { color: hsla(50, 50, 69, 1); }
+.Mode-3-hsla { color: hsla(28, 40, 46, 1); }
+.Mode-4-hsla { color: hsla(5, 39, 58, 1); }
+.Mode-5-hsla { color: hsla(0, 37, 39, 1); }
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0 auto;
+    padding: 20px;
+    background: #030926;
+}
+
+
+
+.container {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.controls {
+    flex: 1;
+    padding: 20px;
+    background: #ece3b7;
+    border-radius: 8px;
+}
+.preview {
+    flex: 2;
+    position: relative;
+            width: 400px;
+            height: 400px;
+}
+.preview-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+    height: auto;
+}
+
+.gold {
+    filter:brightness(0) saturate(100%) invert(51%) sepia(92%) saturate(2637%) hue-rotate(349deg) brightness(169%) contrast(97%);
+}
+.white {
+    filter:brightness(0) saturate(0%) invert(51%) sepia(92%) saturate(0%) hue-rotate(349deg) brightness(169%) contrast(97%);
+    box-shadow: 0px 0px 3px rgba(255,255,255,0.5);
+}
+
+.hidden{
+    display: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #8C3F3F;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+button:hover {
+    background-color: #8C3F3F;
+}
+
+.button-right{
+    position: absolute;
+    width: 240px;
+    right: 30px;
+    bottom: 30px;
+}
+
+.button-left{
+    position: absolute;
+    width: 240px;
+    left: 30px;
+    bottom: 30px;
+}
+
+.slider-container {
+    margin: 20px 0;
+}
+.slider-label {
+    display: block;
+    margin-bottom: 5px;
+    text-transform: capitalize;
+    text-align: justify;
+  text-justify: inter-word; /* Provides better justification in some browsers */
+  hyphens: auto; /* Optional: enables hyphenation */
+
+}
+.slider-value {
+    display: block;
+    text-align: center;
+    margin-top: 5px;
+    font-weight: bold;
+}
+input[type="range"] {
+    width: 100%;
+    -webkit-appearance: none;
+  width: 100%;
+  height: 10px;
+  background: #8C3F3F;
+  outline: none;
+  opacity: 0.7;
+  transition: opacity .2s;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    background: #4CAF50;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 2px solid #2196F3;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  }
+
+  /* Firefox */
+input[type="range"]::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: #D9CC8B;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 4px solid #8C3F3F;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  }
+
+  input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background-color: #D9CC8B;
+    border: 4px solid #8C3F3F;
+    border-radius: 4px;
+    outline: none;
+    cursor: pointer;
+    vertical-align: bottom;
+  }
+  
+  /* Style the checkbox when it's checked */
+  input[type="checkbox"]:checked {
+    background-color: #8C3F3F; /* Blue background when checked */
+    border-color: #8C3F3F;
+    position: relative;
+  }
